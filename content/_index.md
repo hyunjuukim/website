@@ -81,65 +81,36 @@ sections:
     content:
       title: Publications
       text: |
-        - **SoundFleXR: Selectively Constraining Axes of Audio Rendering Presentations**  
-          Brandon Woodard, **Hyunju Kim**, Hyunsung Cho, David Lindlbauer, Rhonda Wilson, Joseph LaViola Jr.  
-          *arXiv preprint · 2026* · [arXiv](https://arxiv.org/abs/2611.28020)
-        
-        - **Who Moved the Robot? Contribution Dissolution in Agentic Telepresence**  
-          **Hyunju Kim**  
-          *Nobody Did This, CSCW ’26 Workshop* · [Workshop Paper](https://kashifimteyaza.github.io/agent-mediated-collaboration/papers.html)
-        
-        - **Designing Embodied Telepresence for Remote Collaboration: A Comparative Study of Robots and Avatars**  
-          **Hyunju Kim**, Yeonju Jang, Mose Sakashita, Brandon Woodard, Yuki Suwabe, Danielle Ihechisim Imogu, Xiaozhen Liu, Guy Hoffman, François Guimbretière  
-          *PACM HCI (CSCW ’26)* · [DOI](https://doi.org/10.1145/3816921) · [Video](https://youtu.be/uBqfn0VkqQ8)
-        
-        - **The Effects of Avatar Gender on Ratings of Reconstructed Teaching**  
-          Yilu Sun, Yejoon Yoo, **Hyunju Kim**, Xianyi Li, Rimjhim Singh, Yuqing Wu, Wei Yang, Aleshia Hayes, Andrea Stevenson Won  
-          *Computers in Human Behavior Reports · 2026* · [DOI](https://doi.org/10.1016/j.chbr.2026.101437)
-        
-        - **DanXeReflect: Interacting with the Spatio-Temporal Past Movements for Embodied, Reflective Choreographic Collaboration**  
-          **Hyunju Kim**, François Guimbretière, Bokyung Lee  
-          *CHI ’26 · Honorable Mention (Top 5%)* · [DOI](https://doi.org/10.1145/3772318.3790808) · [Video](https://youtu.be/FZyWqiVWjB4)
-        
-        - **Reframing Wizard-of-Oz for Proxy-Mediated Interaction**  
-          Jieun Kim\* and **Hyunju Kim\*** (\* Co-first authors)  
-          *CHI EA ’26* · [DOI](https://doi.org/10.1145/3772363.3799017)
-        
-        - **MRTransformer: Transforming Avatar Non-verbal Behavior for Remote MR Collaboration in Incongruent Spaces**  
-          Cheng Yao Wang, **Hyunju Kim**, Payod Panda, Eyal Ofek, Mar Gonzalez-Franco, Andrea Stevenson Won  
-          *ISMAR-Adjunct ’24* · [IEEE Xplore](https://ieeexplore.ieee.org/document/10765238)
-        
-        - **AvatarPilot: Decoupling One-to-One Motions from Their Semantics with Weighted Interpolations**  
-          Cheng Yao Wang, Eyal Ofek, **Hyunju Kim**, Payod Panda, Andrea Stevenson Won, Mar Gonzalez-Franco  
-          *ISMAR-Adjunct ’24* · [IEEE Xplore](https://ieeexplore.ieee.org/document/10765138)
-        
-        - **VRoxy: Wide-Area Collaboration From an Office Using a VR-Driven Robotic Proxy**  
-          Mose Sakashita, **Hyunju Kim**, Brandon Woodard, Ruidong Zhang, François Guimbretière  
-          *UIST ’23* · [DOI](https://doi.org/10.1145/3586183.3606743) · [Video](https://www.youtube.com/watch?v=1hpaASC_Xls)
-        
-        - **ReMotion: Supporting Remote Collaboration in Open Space with Automatic Robotic Embodiment**  
-          Mose Sakashita, Ruidong Zhang, Xiaoyi Li, **Hyunju Kim**, Michael Russo, Cheng Zhang, Malte F. Jung, François Guimbretière  
-          *CHI ’23* · [DOI](https://dl.acm.org/doi/10.1145/3544548.3580699) · [Video](https://www.youtube.com/watch?v=SaJQQTBBbFw)
-        
-        - **Comparing the Impact of Professional and Automatic Closed Captions on Video-Watching Experience**  
-          **Hyunju Kim**, Yan Tao, Chuanrui Liu, Yuzhuo Zhang, Yuxin Li  
-          *CHI EA ’23* · [DOI](https://dl.acm.org/doi/10.1145/3544549.3585634)
-        
-        - **Providing Dual Awareness Using Multimodal Cues for Collaborative Manipulation in Virtual Environments**  
-          **Hyunju Kim**, Jung-Min Park  
-          *International Journal of Human–Computer Interaction · 2023* · [DOI](https://www.tandfonline.com/doi/full/10.1080/10447318.2023.2188533)
-        
-        - **Human-Centered Dynamic Service Scheduling Approach in Multi-Agent Environments**  
-          Yunseo Jung, **Hyunju Kim**, Kyung-Duk Suh, Jung-Min Park  
-          *Applied Sciences · 2022* · [MDPI](https://www.mdpi.com/2076-3417/12/21/10850)
-        
-        - **RealityBrush: An AR Authoring System that Captures and Utilizes Kinetic Properties of Everyday Objects**  
-          **Hyunju Kim**, Sanghwa Hong, Junki Kim, Taesoo Jang, Woontack Woo, Seongkook Heo, Byungjoo Lee  
-          *Multimedia Tools and Applications · 2021* · [DOI](https://link.springer.com/article/10.1007/s11042-020-09332-4) · [Video](https://youtu.be/y5rFqXztRdk)
-        
-        - **Button++: Designing Risk-aware Smart Buttons**  
-          Eunji Park, **Hyunju Kim**, Byungjoo Lee  
-          *CHI EA ’18* · [DOI](https://dl.acm.org/doi/10.1145/3170427.3188645)
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>SoundFleXR: Selectively Constraining Axes of Audio Rendering Presentations</strong></div><div>Brandon Woodard, <strong>Hyunju Kim</strong>, Hyunsung Cho, David Lindlbauer, Rhonda Wilson, Joseph LaViola Jr.</div><div><em>arXiv preprint · 2026</em> · <a href="https://arxiv.org/abs/2611.28020">arXiv</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>Who Moved the Robot? Contribution Dissolution in Agentic Telepresence</strong></div><div><strong>Hyunju Kim</strong></div><div><em>Nobody Did This, CSCW ’26 Workshop</em> · <a href="https://kashifimteyaza.github.io/agent-mediated-collaboration/papers.html">Workshop Paper</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/comparative-study-of-robots-and-avatars/Moneyshot.png" alt="Designing Embodied Telepresence for Remote Collaboration: A Comparative Study of Robots and Avatars" loading="lazy"></div><div class="publication-compact-copy"><div><strong>Designing Embodied Telepresence for Remote Collaboration: A Comparative Study of Robots and Avatars</strong></div><div><strong>Hyunju Kim</strong>, Yeonju Jang, Mose Sakashita, Brandon Woodard, Yuki Suwabe, Danielle Ihechisim Imogu, Xiaozhen Liu, Guy Hoffman, François Guimbretière</div><div><em>PACM HCI (CSCW ’26)</em> · <a href="https://doi.org/10.1145/3816921">DOI</a> · <a href="https://youtu.be/uBqfn0VkqQ8">Video</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>The Effects of Avatar Gender on Ratings of Reconstructed Teaching</strong></div><div>Yilu Sun, Yejoon Yoo, <strong>Hyunju Kim</strong>, Xianyi Li, Rimjhim Singh, Yuqing Wu, Wei Yang, Aleshia Hayes, Andrea Stevenson Won</div><div><em>Computers in Human Behavior Reports · 2026</em> · <a href="https://doi.org/10.1016/j.chbr.2026.101437">DOI</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/danxereflect-interacting-with-the-spatio-temporal-past-movements-for-embodied-reflective-choreographic-collaboration/teaser.png" alt="DanXeReflect: Interacting with the Spatio-Temporal Past Movements for Embodied, Reflective Choreographic Collaboration" loading="lazy"></div><div class="publication-compact-copy"><div><strong>DanXeReflect: Interacting with the Spatio-Temporal Past Movements for Embodied, Reflective Choreographic Collaboration</strong></div><div><strong>Hyunju Kim</strong>, François Guimbretière, Bokyung Lee</div><div><em>CHI ’26 · Honorable Mention (Top 5%)</em> · <a href="https://doi.org/10.1145/3772318.3790808">DOI</a> · <a href="https://youtu.be/FZyWqiVWjB4">Video</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/Reframing2026/teaser.png" alt="Reframing Wizard-of-Oz for Proxy-Mediated Interaction" loading="lazy"></div><div class="publication-compact-copy"><div><strong>Reframing Wizard-of-Oz for Proxy-Mediated Interaction</strong></div><div>Jieun Kim&#42; and <strong>Hyunju Kim&#42;</strong> (&#42; Co-first authors)</div><div><em>CHI EA ’26</em> · <a href="https://doi.org/10.1145/3772363.3799017">DOI</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>MRTransformer: Transforming Avatar Non-verbal Behavior for Remote MR Collaboration in Incongruent Spaces</strong></div><div>Cheng Yao Wang, <strong>Hyunju Kim</strong>, Payod Panda, Eyal Ofek, Mar Gonzalez-Franco, Andrea Stevenson Won</div><div><em>ISMAR-Adjunct ’24</em> · <a href="https://ieeexplore.ieee.org/document/10765238">IEEE Xplore</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>AvatarPilot: Decoupling One-to-One Motions from Their Semantics with Weighted Interpolations</strong></div><div>Cheng Yao Wang, Eyal Ofek, <strong>Hyunju Kim</strong>, Payod Panda, Andrea Stevenson Won, Mar Gonzalez-Franco</div><div><em>ISMAR-Adjunct ’24</em> · <a href="https://ieeexplore.ieee.org/document/10765138">IEEE Xplore</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/vroxy2023/vroxy.png" alt="VRoxy: Wide-Area Collaboration From an Office Using a VR-Driven Robotic Proxy" loading="lazy"></div><div class="publication-compact-copy"><div><strong>VRoxy: Wide-Area Collaboration From an Office Using a VR-Driven Robotic Proxy</strong></div><div>Mose Sakashita, <strong>Hyunju Kim</strong>, Brandon Woodard, Ruidong Zhang, François Guimbretière</div><div><em>UIST ’23</em> · <a href="https://doi.org/10.1145/3586183.3606743">DOI</a> · <a href="https://www.youtube.com/watch?v=1hpaASC_Xls">Video</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="https://i.ytimg.com/vi/SaJQQTBBbFw/mqdefault.jpg" alt="ReMotion: Supporting Remote Collaboration in Open Space with Automatic Robotic Embodiment" loading="lazy"></div><div class="publication-compact-copy"><div><strong>ReMotion: Supporting Remote Collaboration in Open Space with Automatic Robotic Embodiment</strong></div><div>Mose Sakashita, Ruidong Zhang, Xiaoyi Li, <strong>Hyunju Kim</strong>, Michael Russo, Cheng Zhang, Malte F. Jung, François Guimbretière</div><div><em>CHI ’23</em> · <a href="https://dl.acm.org/doi/10.1145/3544548.3580699">DOI</a> · <a href="https://www.youtube.com/watch?v=SaJQQTBBbFw">Video</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/comparing2023/CC.png" alt="Comparing the Impact of Professional and Automatic Closed Captions on Video-Watching Experience" loading="lazy"></div><div class="publication-compact-copy"><div><strong>Comparing the Impact of Professional and Automatic Closed Captions on Video-Watching Experience</strong></div><div><strong>Hyunju Kim</strong>, Yan Tao, Chuanrui Liu, Yuzhuo Zhang, Yuxin Li</div><div><em>CHI EA ’23</em> · <a href="https://dl.acm.org/doi/10.1145/3544549.3585634">DOI</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/kim2024providing/DualAwareness.png" alt="Providing Dual Awareness Using Multimodal Cues for Collaborative Manipulation in Virtual Environments" loading="lazy"></div><div class="publication-compact-copy"><div><strong>Providing Dual Awareness Using Multimodal Cues for Collaborative Manipulation in Virtual Environments</strong></div><div><strong>Hyunju Kim</strong>, Jung-Min Park</div><div><em>International Journal of Human–Computer Interaction · 2023</em> · <a href="https://www.tandfonline.com/doi/full/10.1080/10447318.2023.2188533">DOI</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>Human-Centered Dynamic Service Scheduling Approach in Multi-Agent Environments</strong></div><div>Yunseo Jung, <strong>Hyunju Kim</strong>, Kyung-Duk Suh, Jung-Min Park</div><div><em>Applied Sciences · 2022</em> · <a href="https://www.mdpi.com/2076-3417/12/21/10850">MDPI</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><img src="/website/publications/kim2021realitybrush/RealityBrush.png" alt="RealityBrush: An AR Authoring System that Captures and Utilizes Kinetic Properties of Everyday Objects" loading="lazy"></div><div class="publication-compact-copy"><div><strong>RealityBrush: An AR Authoring System that Captures and Utilizes Kinetic Properties of Everyday Objects</strong></div><div><strong>Hyunju Kim</strong>, Sanghwa Hong, Junki Kim, Taesoo Jang, Woontack Woo, Seongkook Heo, Byungjoo Lee</div><div><em>Multimedia Tools and Applications · 2021</em> · <a href="https://link.springer.com/article/10.1007/s11042-020-09332-4">DOI</a> · <a href="https://youtu.be/y5rFqXztRdk">Video</a></div></div></article>
+
+        <article class="publication-compact-row"><div class="publication-compact-thumb"><span class="publication-thumb-placeholder" aria-hidden="true"><svg width="25" height="30" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 1h10l5 5v21H5z M15 1v6h5 M8 12h9 M8 16h9 M8 20h6"/></svg></span></div><div class="publication-compact-copy"><div><strong>Button++: Designing Risk-aware Smart Buttons</strong></div><div>Eunji Park, <strong>Hyunju Kim</strong>, Byungjoo Lee</div><div><em>CHI EA ’18</em> · <a href="https://dl.acm.org/doi/10.1145/3170427.3188645">DOI</a></div></div></article>
+
   - block: markdown
     id: teaching
     content:
