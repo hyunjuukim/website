@@ -16,9 +16,11 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: |
-        Hello! I am a Ph.D. candidate in [**Information Science**](https://infosci.cornell.edu/) at Cornell University, advised by [**François Guimbretière**](https://infosci.cornell.edu/people/francois-guimbretiere). My research explores how embodied technologies can support collaborative activities across distance. I build and study telepresence robots, XR avatars, and AI agents that act on people’s behalf, focusing on how these technologies enable people to coordinate, communicate, and reflect together.
+        Hello, I'm Hyunju (Hyun-joo)! My research focuses on **embodied remote collaboration**: designing robotic and virtual bodies for collaboration across distance. People collaborate through their bodies: they walk side by side, point at things, and manipulate objects together in a shared space. *How can people continue to collaborate through their bodies when they are physically apart?*
 
-        Before joining Cornell, I was a Post-Master Researcher at the AI & Robot Institute of the Korea Institute of Science and Technology (KIST). I received my M.Eng. in Culture Technology from KAIST and my B.S. in Electrical Engineering from Ewha Womans University.
+        I envision that telepresence robots and XR avatars will enable people to work together across distance as naturally as they do in person. As these embodied technologies become more autonomous, I explore how people can delegate and reclaim control over their remote bodies while maintaining their agency and coordinating with collaborators. To this end, I design and build telepresence systems that combine robots, XR interfaces, and AI agents, and conduct user studies to understand how remote and on-site collaborators work together through these bodies.
+
+        I am currently a Ph.D. candidate in [Information Science](https://infosci.cornell.edu/) at Cornell University, advised by [François Guimbretière](https://infosci.cornell.edu/people/francois-guimbretiere). Before joining Cornell, I was a Post-Master Researcher at the AI & Robot Institute of the Korea Institute of Science and Technology (KIST). I received my M.Eng. in Culture Technology from KAIST and my B.S. in Electrical Engineering from Ewha Womans University. My work has been published at ACM CHI, UIST, and CSCW, and recognized with a Best Paper Honorable Mention Award at CHI 2026.
       show_education: false
       headings:
         about: ''
