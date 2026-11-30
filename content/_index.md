@@ -20,11 +20,9 @@ sections:
 
         People collaborate through their *bodies*: they walk side by side, point at things, and manipulate objects together, often without consciously attending to their movements. Yet through telepresence robots and XR avatars, these natural movements can become deliberate control tasks, distracting both remote and local collaborators from their shared activities. Advances in AI can help reduce the need for deliberate control, but autonomous movements raise new questions about how collaborators perceive and respond to them.
 
-        I envision a future in which people can act, interact, and contribute naturally through remote bodies. My research explores how people can delegate and reclaim control over their remote bodies while maintaining their agency, and how these bodies and their behaviors shape collaboration. To this end, I design and build telepresence systems combining robots, XR interfaces, and AI agents, and study how people collaborate through them.
+        I envision a future in which people can act, interact, and contribute naturally through remote bodies. My research explores how people can delegate and reclaim control over their remote bodies while maintaining their agency, and how these bodies and their behaviors shape collaboration. To this end, I design and build telepresence systems combining robots, XR interfaces, and AI agents, and study how people collaborate through them. My work has appeared at ACM CHI, UIST, and CSCW and received a Best Paper Honorable Mention Award at CHI 2026.
 
         I am currently a Ph.D. candidate in [Information Science](https://infosci.cornell.edu/) at Cornell University, advised by [François Guimbretière](https://infosci.cornell.edu/people/francois-guimbretiere). Before joining Cornell, I was a Post-Master Researcher at the AI & Robot Institute of the Korea Institute of Science and Technology (KIST). I received my M.Eng. in Culture Technology from KAIST and my B.S. in Electrical Engineering from Ewha Womans University.
-
-        My work has been published at ACM CHI, UIST, and CSCW, and has been recognized with a Best Paper Honorable Mention Award at CHI 2026.
       show_education: false
       headings:
         about: ''
