@@ -273,3 +273,11 @@ html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details >
 /* Use the full shared right column for biography text, including nested paragraphs. */
 .resume-biography .md\:col-span-8 {min-width:0;}
 .resume-biography .md\:col-span-8 :is(.prose,.bio-text,.bio-text p) {max-width:none!important;width:100%!important;box-sizing:border-box;}
+
+/* Compact publication list */
+.publication-compact-row {display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:start;margin:0 0 20px;}
+.publication-compact-thumb {width:110px;height:80px;border-radius:6px;overflow:hidden;background:#f5f1ed;display:flex;align-items:center;justify-content:center;}
+.publication-compact-thumb img {width:100%;height:100%;object-fit:contain;margin:0!important;display:block;}
+.publication-thumb-placeholder {color:#a68b74;display:flex;align-items:center;justify-content:center;}
+.publication-compact-copy {min-width:0;line-height:1.5;}
+@media(max-width:600px){.publication-compact-row{grid-template-columns:78px minmax(0,1fr);gap:10px;}.publication-compact-thumb{width:78px;height:60px;}}
