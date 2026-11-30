@@ -281,3 +281,10 @@ html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details >
 .publication-thumb-placeholder {color:#a68b74;display:flex;align-items:center;justify-content:center;}
 .publication-compact-copy {min-width:0;line-height:1.5;}
 @media(max-width:600px){.publication-compact-row{grid-template-columns:78px minmax(0,1fr);gap:10px;}.publication-compact-thumb{width:78px;height:60px;}}
+
+.publication-zoom-link {display:block;width:100%;height:100%;cursor:zoom-in;}
+.publication-zoom-link:hover img {opacity:.85;}
+.publication-image-dialog {position:fixed;inset:0;margin:auto;padding:36px 12px 12px;border:0;border-radius:10px;background:white;max-width:94vw;max-height:92vh;overflow:auto;}
+.publication-image-dialog::backdrop {background:rgba(0,0,0,.8);}
+.publication-image-dialog img {display:block;max-width:88vw;max-height:80vh;width:auto;height:auto;object-fit:contain;margin:0!important;}
+.publication-image-dialog button {position:absolute;right:8px;top:3px;font-size:26px;line-height:1;cursor:pointer;color:#503426;background:transparent;border:0;}
