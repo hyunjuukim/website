@@ -347,3 +347,8 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
 .publication-image-dialog > button {width:30px;height:30px;top:6px;right:8px;border-radius:50%;background:#fff!important;color:#503426!important;outline:none;box-shadow:none!important;}
 .publication-image-dialog > button:hover {background:#A67C52!important;color:white!important;}
 @media(max-width:600px){.publication-image-dialog[open]{padding:38px 12px 14px;gap:10px;}}
+
+/* Unified lightbox typography and breathing room */
+.publication-dialog-copy,.publication-dialog-copy :is(strong,b,em) {color:#503426!important;}
+.publication-image-dialog[open] {gap:32px;}
+@media(max-width:600px){.publication-image-dialog[open]{gap:24px;}}
