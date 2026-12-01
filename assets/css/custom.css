@@ -288,3 +288,7 @@ html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details >
 .publication-image-dialog::backdrop {background:rgba(0,0,0,.8);}
 .publication-image-dialog img {display:block;max-width:88vw;max-height:80vh;width:auto;height:auto;object-fit:contain;margin:0!important;}
 .publication-image-dialog button {position:absolute;right:8px;top:3px;font-size:26px;line-height:1;cursor:pointer;color:#503426;background:transparent;border:0;}
+
+/* Consistent lightbox viewing area; preserve original image proportions. */
+.publication-image-dialog {box-sizing:border-box;width:min(900px,94vw);height:min(640px,88vh);max-width:94vw;max-height:88vh;overflow:hidden;}
+.publication-image-dialog img {width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;}
