@@ -16,7 +16,7 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
       text: |
-        Hi, I’m Hyunju 🌼 (Hyun-joo)!  
+        Hi, I’m Hyunju <img src="/website/favicon-hk.svg?v=flower1" alt="" style="display:inline-block;width:1em;height:1em;vertical-align:-0.12em;margin:0;"> (Hyun-joo)!  
         My research focuses on **embodied remote collaboration**: designing robotic and virtual bodies for collaboration across distance. While telepresence often turns natural bodily movements into deliberate control tasks, AI offers new possibilities for more natural embodied collaboration. My research explores (1) *how people can delegate and reclaim control over their remote bodies while maintaining their agency*, and (2) *how these bodies and their behaviors shape collaboration*. To this end, I design and build telepresence systems combining robots, XR interfaces, and AI agents, and study how people collaborate through them. My work has appeared at ACM CHI, UIST, and CSCW and received an Honorable Mention Award at CHI 2026.
 
         I am currently a Ph.D. candidate in [**Information Science**](https://infosci.cornell.edu/) at Cornell University, advised by [**François Guimbretière**](https://infosci.cornell.edu/people/francois-guimbretiere). Before joining Cornell, I was a Post-Master Researcher at the AI & Robot Institute of the Korea Institute of Science and Technology (KIST). I received my M.Eng. in Culture Technology from KAIST and my B.S. in Electrical Engineering from Ewha Womans University.
