@@ -352,3 +352,14 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
 .publication-dialog-copy,.publication-dialog-copy :is(strong,b,em) {color:#503426!important;}
 .publication-image-dialog[open] {gap:32px;}
 @media(max-width:600px){.publication-image-dialog[open]{gap:24px;}}
+
+/* Compact inline publication link buttons, matching surrounding font size. */
+:is(.publication-compact-copy,.publication-dialog-copy) a[href] {
+ display:inline-block;vertical-align:baseline;font-size:inherit!important;line-height:1.2;font-weight:600;
+ padding:2px 7px;border-radius:4px;background:#A67C52!important;color:#fff!important;
+ -webkit-text-fill-color:#fff!important;text-decoration:none!important;white-space:nowrap;
+ transition:background-color .15s ease;
+}
+html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:hover,:focus-visible) {
+ background:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;
+}
