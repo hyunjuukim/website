@@ -317,3 +317,8 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
   box-shadow:none!important;
 }
 html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible) {background:#A67C52!important;}
+
+/* Publication thumbnail background and hover */
+.publication-compact-thumb {background:#fff!important;transition:background-color .15s ease;}
+.publication-compact-thumb:is(:hover,:focus-within) {background:#A67C52!important;}
+.publication-compact-thumb .publication-zoom-link {background:transparent!important;}
