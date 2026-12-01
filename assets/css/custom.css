@@ -363,3 +363,6 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
 html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:hover,:focus-visible) {
  background:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;
 }
+
+#teaching .prose a.teaching-course-button {font-size:inherit!important;line-height:1.2!important;padding:2px 7px!important;border-radius:4px!important;vertical-align:baseline;display:inline-block!important;color:#fff!important;-webkit-text-fill-color:#fff!important;}
+#teaching .prose a.teaching-course-button:is(:hover,:focus-visible) {background:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;}
