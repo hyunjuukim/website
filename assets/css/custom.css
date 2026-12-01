@@ -304,3 +304,16 @@ header :is(.nav-link,.navbar-nav a,nav ul a):not(.navbar-brand):not(.nav-brand):
   background-color:#A67C52!important;color:#fff!important;text-decoration:none!important;border-bottom-color:transparent!important;
 }
 header :is(.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible)::after {text-decoration:none!important;border-bottom-color:transparent!important;background-color:transparent!important;}
+
+/* Override theme and global link hover rules, including nested menu labels. */
+html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible),
+html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible) * {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+  text-decoration-color:transparent!important;
+  border-bottom-color:transparent!important;
+  box-shadow:none!important;
+}
+html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible) {background:#A67C52!important;}
