@@ -283,7 +283,7 @@ html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details >
 @media(max-width:600px){.publication-compact-row{grid-template-columns:78px minmax(0,1fr);gap:10px;}.publication-compact-thumb{width:78px;height:60px;}}
 
 .publication-zoom-link {display:block;width:100%;height:100%;cursor:zoom-in;}
-.publication-zoom-link:hover img {opacity:.85;}
+.publication-zoom-link:hover img {opacity:1;}
 .publication-image-dialog {position:fixed;inset:0;margin:auto;padding:36px 12px 12px;border:0;border-radius:10px;background:white;max-width:94vw;max-height:92vh;overflow:auto;}
 .publication-image-dialog::backdrop {background:rgba(0,0,0,.8);}
 .publication-image-dialog img {display:block;max-width:88vw;max-height:80vh;width:auto;height:auto;object-fit:contain;margin:0!important;}
@@ -320,5 +320,8 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
 
 /* Publication thumbnail background and hover */
 .publication-compact-thumb {background:#fff!important;transition:background-color .15s ease;}
-.publication-compact-thumb:is(:hover,:focus-within) {background:#A67C52!important;}
+.publication-compact-thumb:is(:hover,:focus-within) {background:#fcf7f1!important;box-shadow:inset 0 0 0 1px #A67C52,0 8px 22px #50342620!important;}
 .publication-compact-thumb .publication-zoom-link {background:transparent!important;}
+
+.publication-compact-thumb {transition:background-color .2s ease,box-shadow .2s ease;}
+.publication-compact-thumb .publication-zoom-link:is(:hover,:focus-visible) {background:transparent!important;text-decoration:none!important;}
