@@ -18,4 +18,4 @@ We replicate the evaluation of static rendered faces and extend the research tow
 
 ## Status
 
-The replication manuscript is under review at HRI 2027 Short Contributions. The animated-face extension is ongoing.
+The replication paper was accepted on December 3, 2026 to HRI 2027 Short Contributions (37.8% acceptance rate). The animated-face extension is ongoing.

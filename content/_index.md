@@ -42,6 +42,13 @@ sections:
         shape: square # Options: circle (default), square, rounded
 
   - block: markdown
+    id: news
+    content:
+      title: News
+      text: |
+        **December 2026** · Our robot-face replication paper was accepted to HRI 2027 Short Contributions.
+
+  - block: markdown
     id: papers
     content:
       title: Featured Publications
@@ -80,6 +87,14 @@ sections:
     content:
       title: Publications
       text: |
+        <article class="publication-compact-row">
+          <div aria-hidden="true"></div>
+          <div class="publication-compact-copy">
+            <div><strong>Replicating the Design Space of Rendered Robot Faces</strong></div>
+            <div><em>HRI 2027 · Short Contributions · Accepted</em> · 37.8% acceptance rate (17 of 45 submissions)</div>
+          </div>
+        </article>
+
         <article class="publication-compact-row"><div class="publication-compact-thumb"><a class="publication-zoom-link" href="/website/media/soundflexr.png?v=6b8f09845740" aria-label="Enlarge image: SoundFleXR: Selectively Constraining Axes of Audio Rendering Presentations" onclick="var d=document.getElementById('publication-image-dialog');if(!d||!d.showModal)return true;d.querySelector('img').src=this.href;d.querySelector('img').alt=this.querySelector('img').alt;var c=d.querySelector('.publication-dialog-copy');c.innerHTML=this.closest('article').querySelector('.publication-compact-copy').innerHTML;c.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener noreferrer';});d.showModal();return false;"><img src="/website/media/soundflexr.png?v=6b8f09845740" alt="SoundFleXR: Selectively Constraining Axes of Audio Rendering Presentations" loading="lazy"></a></div><div class="publication-compact-copy"><div><strong>SoundFleXR: Selectively Constraining Axes of Audio Rendering Presentations</strong></div><div>Brandon Woodard, <strong>Hyunju Kim</strong>, Hyunsung Cho, David Lindlbauer, Rhonda Wilson, Joseph LaViola Jr.</div><div><em>arXiv preprint · 2026</em> · <a href="https://arxiv.org/abs/2611.28020">arXiv</a></div></div></article>
 
         <article class="publication-compact-row"><div class="publication-compact-thumb"><a class="publication-zoom-link" href="/website/media/who-moved-the-robot.png?v=4ae61acb5207" aria-label="Enlarge image: Who Moved the Robot? Contribution Dissolution in Agentic Telepresence" onclick="var d=document.getElementById('publication-image-dialog');if(!d||!d.showModal)return true;d.querySelector('img').src=this.href;d.querySelector('img').alt=this.querySelector('img').alt;var c=d.querySelector('.publication-dialog-copy');c.innerHTML=this.closest('article').querySelector('.publication-compact-copy').innerHTML;c.querySelectorAll('a').forEach(function(a){a.target='_blank';a.rel='noopener noreferrer';});d.showModal();return false;"><img src="/website/media/who-moved-the-robot.png?v=4ae61acb5207" alt="Who Moved the Robot? Contribution Dissolution in Agentic Telepresence" loading="lazy"></a></div><div class="publication-compact-copy"><div><strong>Who Moved the Robot? Contribution Dissolution in Agentic Telepresence</strong></div><div><strong>Hyunju Kim</strong></div><div><em>Nobody Did This, CSCW ’26 Workshop</em> · <a href="https://kashifimteyaza.github.io/agent-mediated-collaboration/papers/kim-who-moved-the-robot.html">Workshop Paper</a></div></div></article>
