@@ -42,13 +42,6 @@ sections:
         shape: square # Options: circle (default), square, rounded
 
   - block: markdown
-    id: news
-    content:
-      title: News
-      text: |
-        **December 2026** · Our robot-face replication paper was accepted to HRI 2027 Short Contributions.
-
-  - block: markdown
     id: papers
     content:
       title: Featured Publications
