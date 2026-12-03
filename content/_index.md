@@ -88,7 +88,11 @@ sections:
       title: Publications
       text: |
         <article class="publication-compact-row">
-          <div aria-hidden="true"></div>
+          <div class="publication-compact-thumb">
+            <a class="publication-zoom-link" href="/website/media/robot-faces-comparison.png" aria-label="Enlarge robot-face comparison" onclick="var d=document.getElementById('publication-image-dialog');if(!d||!d.showModal)return true;d.querySelector('img').src=this.href;d.querySelector('img').alt=this.querySelector('img').alt;d.querySelector('.publication-dialog-copy').innerHTML=this.closest('article').querySelector('.publication-compact-copy').innerHTML;d.showModal();return false;">
+              <img src="/website/media/robot-faces-comparison.png" alt="Original and reconstructed rendered robot faces across 17 conditions" loading="lazy">
+            </a>
+          </div>
           <div class="publication-compact-copy">
             <div><strong>Replicating the Design Space of Rendered Robot Faces</strong></div>
             <div><strong>Hyunju Kim</strong>, Ross Mead, Saad Elbeleidy</div>
