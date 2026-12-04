@@ -392,3 +392,13 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision:has(.rv-user[aria-pressed="true"]) .rv-note-user,
 .research-vision:has(.rv-partner[aria-pressed="true"]) .rv-note-partner {display:block;}
 @media (prefers-reduced-motion:reduce) {.research-vision .rv-hotspot,.research-vision .rv-expanded {transition:none;}}
+
+/* Remote User hover artwork: align the original circle and bottom nameplate. */
+.research-vision .rv-user-expanded {position:absolute;z-index:2;left:2.35%;bottom:16.9%;width:20.43%!important;height:auto!important;max-width:none!important;margin:0!important;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s;}
+.research-vision.is-user-ready .rv-user[aria-pressed="true"] ~ .rv-user-expanded {opacity:1;visibility:visible;}
+.research-vision.is-user-ready .rv-user[aria-pressed="true"] {border-color:transparent!important;box-shadow:none!important;background:transparent!important;}
+@media (hover:hover) and (pointer:fine) {
+  .research-vision.is-user-ready .rv-user:hover:not([data-suppress-hover]) ~ .rv-user-expanded {opacity:1;visibility:visible;}
+  .research-vision.is-user-ready .rv-user:hover {border-color:transparent!important;box-shadow:none!important;background:transparent!important;}
+}
+@media (prefers-reduced-motion:reduce) {.research-vision .rv-user-expanded {transition:none;}}
