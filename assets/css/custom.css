@@ -366,3 +366,29 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 
 #teaching .prose a.teaching-course-button {font-size:inherit!important;line-height:1.2!important;padding:2px 7px!important;border-radius:4px!important;vertical-align:baseline;display:inline-block!important;color:#fff!important;-webkit-text-fill-color:#fff!important;}
 #teaching .prose a.teaching-course-button:is(:hover,:focus-visible) {background:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;}
+
+/* Interactive research vision: the base and expanded artwork share the same central panel coordinates. */
+.research-vision {position:relative;margin:20px 0 24px;max-width:100%;color:#503426;}
+.research-vision .rv-fallback {display:block;width:100%;height:auto;margin:0!important;}
+.research-vision .rv-interactive {display:none;}
+.research-vision.is-base-ready.is-detail-ready .rv-fallback {display:none;}
+.research-vision.is-base-ready.is-detail-ready .rv-interactive {display:block;padding-top:10.8%;}
+.research-vision .rv-stage {position:relative;isolation:isolate;overflow:visible;}
+.research-vision .rv-base {display:block;width:100%!important;height:auto!important;margin:0!important;}
+.research-vision .rv-hotspot {position:absolute;z-index:3;box-sizing:border-box;appearance:none;border:2px solid transparent!important;border-radius:12px;background:transparent!important;box-shadow:none!important;padding:0!important;margin:0!important;cursor:pointer;transition:box-shadow .18s,border-color .18s,background-color .18s;}
+.research-vision .rv-user {left:2.2%;top:10%;width:18.4%;height:74%;}
+.research-vision .rv-bodies {left:32.2%;top:6.5%;width:35.1%;height:77%;}
+.research-vision .rv-partner {left:79%;top:10%;width:18.5%;height:74%;}
+.research-vision .rv-hotspot:is(:focus-visible,[aria-pressed="true"]) {border-color:#A67C52!important;box-shadow:0 0 0 3px #A67C5230!important;outline:none;}
+.research-vision .rv-expanded {position:absolute;z-index:2;left:32.2%;bottom:16.7%;width:35.1%!important;height:auto!important;max-width:none!important;margin:0!important;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,visibility .18s;filter:drop-shadow(0 3px 5px #50342624);}
+.research-vision .rv-bodies[aria-pressed="true"] ~ .rv-expanded {opacity:1;visibility:visible;}
+.research-vision .rv-bodies[aria-pressed="true"] {border-color:transparent!important;box-shadow:none!important;}
+@media (hover:hover) and (pointer:fine) {
+  .research-vision .rv-hotspot:hover {border-color:#A67C52!important;box-shadow:0 0 0 3px #A67C5226!important;background:#A67C5209!important;}
+  .research-vision .rv-bodies:hover ~ .rv-expanded {opacity:1;visibility:visible;}
+  .research-vision .rv-bodies:hover {border-color:transparent!important;box-shadow:none!important;background:transparent!important;}
+}
+.research-vision .rv-note {display:none;margin:8px 0 0!important;padding:10px 12px;border-left:3px solid #A67C52;border-radius:4px;background:#fcf7f1;color:#503426;font-size:.9em;line-height:1.45;}
+.research-vision:has(.rv-user[aria-pressed="true"]) .rv-note-user,
+.research-vision:has(.rv-partner[aria-pressed="true"]) .rv-note-partner {display:block;}
+@media (prefers-reduced-motion:reduce) {.research-vision .rv-hotspot,.research-vision .rv-expanded {transition:none;}}
