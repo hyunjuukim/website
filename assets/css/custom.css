@@ -464,7 +464,17 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Mobile research diagram touch targets: preserve the artwork and arrows,
    but reserve a larger, readable row of controls underneath. */
 @media (max-width: 767px) {
-  .research-vision {margin-bottom:62px!important;}
+  .research-vision {aspect-ratio:auto;margin-bottom:62px!important;}
+  .research-vision .rv-title {
+    position:relative;top:auto;left:auto;width:100%;
+    font-size:clamp(14px,4.2cqw,20px);line-height:1.3;
+    margin:0 0 5px!important;
+  }
+  .research-vision .rv-title-hint {
+    font-size:clamp(11px,3cqw,14px);margin-left:4px;
+  }
+  /* Give the larger title its own line box, then place the artwork immediately below. */
+  .research-vision .rv-stage {position:relative;inset:auto;width:100%;aspect-ratio:1055 / 280;}
   .research-vision .rv-user {--rv-button-width:26cqw;--rv-back-button-width:22cqw;--rv-mobile-offset:1.675cqw;}
   .research-vision .rv-bodies {--rv-button-width:32cqw;--rv-back-button-width:36cqw;--rv-mobile-offset:0cqw;}
   .research-vision .rv-partner {--rv-button-width:29cqw;--rv-back-button-width:32cqw;--rv-mobile-offset:.75cqw;}
