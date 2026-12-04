@@ -222,7 +222,7 @@ html:not(.dark) #section-resume-biography-3 span.bg-primary-50.rounded-full:hove
 .dark {--hk-hover:#d6b89f;--hk-hover-text:#39271b;}
 :is(a[href],button,summary,[role="button"],[role="link"],input[type="button"],input[type="submit"]):not(:disabled):not([aria-disabled="true"]) {cursor:pointer;transition:color .2s ease,background-color .2s ease,border-color .2s ease,box-shadow .2s ease;}
 a[href]:not([href*="/authors/"]):not([href*="/author/"]):not(.bio-social-icon):not(.activity-grid article > a):is(:hover,:focus-visible) {color:var(--hk-hover)!important;text-decoration:underline!important;text-underline-offset:3px;}
-:is(button, [role="button"],input[type="button"],input[type="submit"]):not(:disabled):not([aria-disabled="true"]):is(:hover,:focus-visible),
+:is(button, [role="button"],input[type="button"],input[type="submit"]):not(:disabled):not([aria-disabled="true"]):not(.rv-hotspot):is(:hover,:focus-visible),
 :is(#papers,#work-in-progress) .featured-research-copy details > summary > a:is(:hover,:focus-visible),
 :is(#papers,#work-in-progress) .featured-research-copy details > summary:hover > span:first-child,
 :is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible > span:first-child,
@@ -383,7 +383,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-base-image {opacity:1;transition:opacity .16s ease;}
 .research-vision .rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
-.research-vision .rv-delegate {left:18.96%;top:42.6%;width:12.56%;}
+.research-vision .rv-delegate {left:18.96%;top:46.1%;width:12.56%;}
 .research-vision .rv-interact {left:67.4%;top:50.2%;width:12.0%;}
 .research-vision .rv-connector svg {display:block;width:100%;height:auto;overflow:visible;font-family:inherit;}
 @media (hover:hover) and (pointer:fine) {
@@ -396,3 +396,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
   .research-vision .rv-partner .rv-hotspot:hover .rv-base-image {opacity:1;}
   .research-vision .rv-partner .rv-hotspot:hover + .rv-hover-image {visibility:hidden;opacity:0;}
 }
+
+/* Image buttons never inherit the site's filled text-button hover treatment. */
+.research-vision button.rv-hotspot:not(:disabled):not([aria-disabled="true"]):is(:hover,:active,:focus,:focus-visible) {background:transparent!important;background-color:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;transform:none!important;}
+.research-vision button.rv-hotspot::before,.research-vision button.rv-hotspot::after {content:none!important;}
