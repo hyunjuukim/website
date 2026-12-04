@@ -385,7 +385,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-bodies[aria-pressed="true"] {border-color:transparent!important;box-shadow:none!important;}
 @media (hover:hover) and (pointer:fine) {
   .research-vision .rv-hotspot:hover {border-color:#A67C52!important;box-shadow:0 0 0 3px #A67C5226!important;background:#A67C5209!important;}
-  .research-vision .rv-bodies:hover ~ .rv-expanded {opacity:1;visibility:visible;}
+  .research-vision .rv-bodies:hover:not([data-suppress-hover]) ~ .rv-expanded {opacity:1;visibility:visible;}
   .research-vision .rv-bodies:hover {border-color:transparent!important;box-shadow:none!important;background:transparent!important;}
 }
 .research-vision .rv-note {display:none;margin:8px 0 0!important;padding:10px 12px;border-left:3px solid #A67C52;border-radius:4px;background:#fcf7f1;color:#503426;font-size:.9em;line-height:1.45;}
