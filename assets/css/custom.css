@@ -407,7 +407,9 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Match the shared circle and body-panel geometry, not the full image canvas. The extra VR view and AI Agent extend upward. */
 .research-vision .rv-user .rv-base-image {width:18.75cqw!important;}
 .research-vision .rv-user .rv-hover-image {width:20.65cqw!important;left:calc(50% + 1.12cqw);bottom:-.86cqw;}
-.research-vision .rv-bodies .rv-artwork img {width:34.98cqw!important;}
+/* Both PNGs have a 398px height. Match the 780px body panel; the 92px agent extension goes left. */
+.research-vision .rv-bodies .rv-base-image {width:34.98cqw!important;}
+.research-vision .rv-bodies .rv-hover-image {width:39.106cqw!important;left:calc(50% - 2.063cqw);}
 .research-vision .rv-partner .rv-base-image {width:16.2cqw!important;left:calc(50% + 3.975cqw);}
 .research-vision .rv-partner .rv-hover-image {width:26.5cqw!important;left:calc(50% + 2.75cqw);bottom:-4.39cqw;clip-path:none;}
 
@@ -452,6 +454,12 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Match each button to the visible face, keeping the baseline fixed. */
 .research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {width:var(--rv-back-button-width)!important;left:calc(50% - var(--rv-back-button-width) / 2);}
 .research-vision .rv-partner:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% + 2.75cqw - var(--rv-back-button-width) / 2);}
+
+/* In the agent face, Delegate ends at the agent icon rather than underneath it. */
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate {left:19.4%;top:calc(60.6% - .5cqw);width:6.05%;}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg text {font-size:34px;}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg g {stroke-width:8.9;}
+.research-vision .rv-bodies:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - 2.063cqw - var(--rv-back-button-width) / 2);}
 
 /* Mobile research diagram touch targets: preserve the artwork and arrows,
    but reserve a larger, readable row of controls underneath. */
