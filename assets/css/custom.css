@@ -392,7 +392,9 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-node:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) .rv-front-label {display:none;}
 .research-vision .rv-node:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) .rv-back-label {display:inline;}
 .research-vision button.rv-hotspot:not(:disabled):not([aria-disabled="true"]):is(:hover,:active,:focus,:focus-visible) {background:transparent!important;background-color:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;transform:none!important;}
-.research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot[data-preview="true"] .rv-label {background:#503426!important;}
+/* Button color reflects the visible face: ochre for original, dark brown for alternate.
+   Previewing the opposite face reverses the color; clicking retains the visible color. */
+.research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) .rv-label {background:#503426!important;}
 .research-vision button.rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision button.rv-hotspot::before,.research-vision button.rv-hotspot::after {content:none!important;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
