@@ -375,9 +375,9 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-title {position:absolute;z-index:4;top:2.8%;left:0;width:100%;font-size:2.65cqw;font-weight:700;line-height:1.2;text-align:center;margin:0!important;pointer-events:none;}
 .research-vision .rv-stage {position:absolute;inset:0;overflow:visible;}
 .research-vision .rv-node {position:absolute;min-width:0;z-index:2;}
-.research-vision .rv-user {left:2.37%;top:12%;width:17.91%;bottom:1.5%;--rv-button-width:17.5cqw;}
-.research-vision .rv-bodies {left:32.04%;top:12%;width:34.98%;bottom:1.5%;--rv-button-width:30cqw;}
-.research-vision .rv-partner {left:68.5%;top:12%;width:30.5%;bottom:1.5%;--rv-button-width:23cqw;}
+.research-vision .rv-user {left:2.37%;top:12%;width:17.91%;bottom:1.5%;--rv-button-width:17.5cqw;--rv-back-button-width:12.5cqw;}
+.research-vision .rv-bodies {left:32.04%;top:12%;width:34.98%;bottom:1.5%;--rv-button-width:18.5cqw;--rv-back-button-width:30cqw;}
+.research-vision .rv-partner {left:68.5%;top:12%;width:30.5%;bottom:1.5%;--rv-button-width:17.5cqw;--rv-back-button-width:26.5cqw;}
 .research-vision button.rv-hotspot {position:absolute;top:calc(100% - 5.8cqw);left:calc(50% - var(--rv-button-width) / 2);right:auto;bottom:auto;z-index:2;display:block;width:var(--rv-button-width)!important;height:auto!important;min-width:0;min-height:0!important;appearance:none;cursor:pointer;background:transparent!important;border:0!important;border-radius:10px;padding:0!important;margin:0!important;box-shadow:none!important;outline:none;transform:none!important;overflow:visible;color:inherit!important;}
 .research-vision .rv-artwork {position:absolute;inset:0 0 7.5cqw;display:block;pointer-events:none;}
 .research-vision .rv-artwork img {position:absolute;left:50%;bottom:0;display:block;width:auto!important;max-width:none!important;height:auto!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:translateX(-50%);pointer-events:none;transition:opacity .16s ease;}
@@ -404,7 +404,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-user .rv-base-image {width:18.75cqw!important;}
 .research-vision .rv-user .rv-hover-image {width:20.65cqw!important;left:calc(50% + 1.12cqw);bottom:-.86cqw;}
 .research-vision .rv-bodies .rv-artwork img {width:34.98cqw!important;}
-.research-vision .rv-partner .rv-base-image {width:16cqw!important;left:calc(50% + 3.975cqw);}
+.research-vision .rv-partner .rv-base-image {width:16.2cqw!important;left:calc(50% + 3.975cqw);}
 .research-vision .rv-partner .rv-hover-image {width:29.5cqw!important;bottom:-.4cqw;clip-path:circle(48.1% at 50% 50%);}
 
 /* Single-line labels remain below the artwork. */
@@ -418,7 +418,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Only the GIF face replaces the Interact connector. Restore the original static partner's size and center. */
 .research-vision .rv-interact {left:67.4%;top:60.6%;width:12.1%;opacity:1;visibility:visible;}
 .research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {opacity:0;visibility:hidden;}
-/* Keep the button fixed across both faces to avoid a pointer-leave loop when the image changes. */
+/* Align the default Local Partner button with its original static image. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
 
 
@@ -442,3 +442,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
   .research-vision:has(button.rv-hotspot:hover) .rv-bodies .rv-label {animation-delay:.10s;}
   .research-vision:has(button.rv-hotspot:hover) .rv-partner .rv-label {animation-delay:.20s;}
 }
+
+/* Match each button to the visible face, keeping the baseline fixed. */
+.research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {width:var(--rv-back-button-width)!important;left:calc(50% - var(--rv-back-button-width) / 2);}
+.research-vision .rv-partner:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - var(--rv-back-button-width) / 2);}
