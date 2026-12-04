@@ -509,3 +509,13 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
     animation:publication-thumbnail-hop .42s ease-in-out both;
   }
 }
+
+/* Inline research emphasis, preserving the paragraph's natural line wrapping. */
+.bio-research-theme,.bio-research-highlight {
+  padding:.08em .24em;
+  border-radius:.2em;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+.bio-research-theme {background:#805a40;color:#fff!important;font-weight:700;}
+.bio-research-highlight {background:#f5e9dd;color:#503426!important;}
