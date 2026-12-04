@@ -421,9 +421,16 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Keep the button fixed across both faces to avoid a pointer-leave loop when the image changes. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
 
-/* Hover the title hint to draw attention to all three label buttons in a short wave.
-   Animate the labels only, keeping their hit areas and image states unchanged. */
-.research-vision .rv-title-hint {pointer-events:auto;cursor:default;}
+
+/* Only the actual ochre buttons are interactive. The title, images and empty
+   diagram area never trigger a preview or the staggered button animation. */
+.research-vision .rv-stage,
+.research-vision .rv-node,
+.research-vision .rv-artwork,
+.research-vision .rv-artwork *,
+.research-vision .rv-title-hint {pointer-events:none!important;cursor:default;}
+.research-vision button.rv-hotspot {pointer-events:auto!important;box-sizing:border-box;height:3.6cqw!important;min-height:3.6cqw!important;max-height:3.6cqw!important;cursor:pointer;}
+.research-vision .rv-label {height:100%;min-height:0;pointer-events:none!important;}
 @keyframes rv-button-hop {
   0%,100% {transform:translateY(0);}
   38% {transform:translateY(-.85cqw);}
@@ -431,7 +438,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
   84% {transform:translateY(-.18cqw);}
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
-  .research-vision:has(.rv-title-hint:hover) .rv-label {animation:rv-button-hop .62s ease-in-out both;}
-  .research-vision:has(.rv-title-hint:hover) .rv-bodies .rv-label {animation-delay:.10s;}
-  .research-vision:has(.rv-title-hint:hover) .rv-partner .rv-label {animation-delay:.20s;}
+  .research-vision:has(button.rv-hotspot:hover) .rv-label {animation:rv-button-hop .62s ease-in-out both;}
+  .research-vision:has(button.rv-hotspot:hover) .rv-bodies .rv-label {animation-delay:.10s;}
+  .research-vision:has(button.rv-hotspot:hover) .rv-partner .rv-label {animation-delay:.20s;}
 }
