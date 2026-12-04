@@ -375,15 +375,15 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-title {position:absolute;z-index:4;top:2.8%;left:0;width:100%;font-size:2.65cqw;font-weight:700;line-height:1.2;text-align:center;margin:0!important;pointer-events:none;}
 .research-vision .rv-stage {position:absolute;inset:0;overflow:visible;}
 .research-vision .rv-node {position:absolute;min-width:0;z-index:2;}
-.research-vision .rv-user {left:2.37%;top:12%;width:17.91%;bottom:4%;}
-.research-vision .rv-bodies {left:32.04%;top:12%;width:34.98%;bottom:4%;}
-.research-vision .rv-partner {left:78.77%;top:12%;width:17.91%;bottom:4%;}
+.research-vision .rv-user {left:2.37%;top:12%;width:17.91%;bottom:1.5%;}
+.research-vision .rv-bodies {left:32.04%;top:12%;width:34.98%;bottom:1.5%;}
+.research-vision .rv-partner {left:78.77%;top:12%;width:17.91%;bottom:1.5%;}
 .research-vision button.rv-hotspot {position:absolute;inset:0;z-index:2;display:block;width:100%!important;height:100%!important;min-width:0;appearance:none;cursor:pointer;background:transparent!important;border:0!important;border-radius:10px;padding:0!important;margin:0!important;box-shadow:none!important;outline:none;transform:none!important;overflow:visible;color:inherit!important;}
-.research-vision .rv-artwork {position:absolute;inset:0 0 6.5cqw;display:block;pointer-events:none;}
+.research-vision .rv-artwork {position:absolute;inset:0 0 7.5cqw;display:block;pointer-events:none;}
 .research-vision .rv-artwork img {position:absolute;left:50%;bottom:0;display:block;width:auto!important;max-width:none!important;height:auto!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:translateX(-50%);pointer-events:none;transition:opacity .16s ease;}
 .research-vision .rv-base-image {z-index:1;opacity:1;}
 .research-vision .rv-hover-image {z-index:2;opacity:0;visibility:hidden;}
-.research-vision .rv-label {position:absolute;top:calc(100% - 4.8cqw);bottom:auto;left:50%;transform:translateX(-50%);box-sizing:border-box;width:max-content;max-width:calc(100% + 1.4cqw);min-height:3.6cqw;display:flex;align-items:center;justify-content:center;padding:.45cqw 1.1cqw;border-radius:1.3cqw;background:#A67C52!important;color:#fff!important;font-size:2cqw;font-weight:700;line-height:1.15;text-align:center;white-space:normal;pointer-events:none;transition:background-color .16s ease;}
+.research-vision .rv-label {position:absolute;top:calc(100% - 5.8cqw);bottom:auto;left:50%;transform:translateX(-50%);box-sizing:border-box;width:max-content;max-width:calc(100% + 1.4cqw);min-height:3.6cqw;display:flex;align-items:center;justify-content:center;padding:.45cqw 1.1cqw;border-radius:1.3cqw;background:#A67C52!important;color:#fff!important;font-size:2cqw;font-weight:700;line-height:1.15;text-align:center;white-space:normal;pointer-events:none;transition:background-color .16s ease;}
 .research-vision .rv-label span {color:#fff!important;}
 .research-vision .rv-back-label {display:none;}
 /* The visible side is the committed side XOR the temporary pointer preview. */
