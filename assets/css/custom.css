@@ -398,7 +398,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision button.rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision button.rv-hotspot::before,.research-vision button.rv-hotspot::after {content:none!important;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
-.research-vision .rv-delegate {left:19.4%;top:calc(60.6% + .32cqw);width:8.8%;}
+.research-vision .rv-delegate {left:19.4%;top:calc(60.6% + 1.02cqw);width:8.8%;}
 .research-vision .rv-delegate svg text {font-size:25px;}
 .research-vision .rv-delegate svg g {stroke-width:6.2;}
 .research-vision .rv-connector svg {display:block;width:100%;height:auto;overflow:visible;font-family:inherit;}
@@ -420,8 +420,8 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-artwork {cursor:default;pointer-events:none;}
 
 /* Keep Interact visible on both faces, shortening it beside the wider transparent GIF. */
-.research-vision .rv-interact {left:65.65%;top:60.6%;width:12.1%;opacity:1;visibility:visible;}
-.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.9%;top:calc(60.6% + .25cqw);width:9.4%;opacity:1;visibility:visible;}
+.research-vision .rv-interact {left:65.65%;top:calc(60.6% + .7cqw);width:12.1%;opacity:1;visibility:visible;}
+.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.9%;top:calc(60.6% + .95cqw);width:9.4%;opacity:1;visibility:visible;}
 .research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact svg text {font-size:23px;}
 /* Align the default Local Partner button with its original static image. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
