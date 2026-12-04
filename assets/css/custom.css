@@ -389,7 +389,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Fit the larger hover artwork first, then scale the normal artwork to match its shared visual elements. */
 .research-vision .rv-user .rv-base-image {left:1.8%;width:85.4%!important;height:85.4%!important;}
 .research-vision .rv-bodies .rv-base-image {left:18.8%;width:62.4%!important;height:62.67%!important;}
-.research-vision .rv-partner .rv-base-image {left:7%;width:86%!important;height:auto!important;bottom:6.5%;}
+.research-vision .rv-partner .rv-base-image {left:-5%;top:7.5%;bottom:auto;width:110%!important;max-width:none!important;height:auto!important;}
 .research-vision .rv-hover-image {inset:0;height:100%!important;}
 /* Connectors span the smaller, centered artwork without changing the diagram on hover. */
 .research-vision .rv-delegate {left:18%;top:56%;width:20.3%;}
