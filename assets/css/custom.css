@@ -371,7 +371,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 
 
 /* Interactive research vision: independently committed two-sided image buttons. */
-.research-vision {position:relative;isolation:isolate;container-type:inline-size;width:100%;max-width:100%;aspect-ratio:1055 / 460;margin:20px 0 24px!important;color:#503426;}
+.research-vision {position:relative;isolation:isolate;container-type:inline-size;width:100%;max-width:100%;aspect-ratio:1055 / 340;margin:20px 0 24px!important;color:#503426;}
 .research-vision .rv-title {position:absolute;z-index:4;top:2.8%;left:0;width:100%;font-size:2.65cqw;font-weight:700;line-height:1.2;text-align:center;margin:0!important;pointer-events:none;}
 .research-vision .rv-stage {position:absolute;inset:0;overflow:visible;}
 .research-vision .rv-node {position:absolute;min-width:0;z-index:2;}
@@ -398,20 +398,20 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision button.rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision button.rv-hotspot::before,.research-vision button.rv-hotspot::after {content:none!important;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
-.research-vision .rv-delegate {left:18.8%;top:calc(60.6% + 1.1cqw);width:10.5%;}
-.research-vision .rv-delegate svg text {font-size:23px;transform:translateY(3px);}
+.research-vision .rv-delegate {left:19.1%;top:calc(100% - 16.3cqw);width:9.4%;}
+.research-vision .rv-delegate svg text {font-size:25px;transform:translateY(3px);}
 .research-vision .rv-delegate svg g {stroke-width:5.2;}
 .research-vision .rv-connector svg {display:block;width:100%;height:auto;overflow:visible;font-family:inherit;}
 @media (prefers-reduced-motion:reduce) {.research-vision .rv-artwork img,.research-vision .rv-label {transition:none!important;}}
 
-/* Match the shared circle and body-panel geometry, not the full image canvas. The extra VR view and AI Agent extend upward. */
-.research-vision .rv-user .rv-base-image {width:17.44cqw!important;}
-.research-vision .rv-user .rv-hover-image {width:19.20cqw!important;left:calc(50% + 1.04cqw);bottom:-.80cqw;}
+/* Match visible artwork geometry at 98% of the original scale. The VR view extends upward and the agent extends left. */
+.research-vision .rv-user .rv-base-image {width:18.375cqw!important;}
+.research-vision .rv-user .rv-hover-image {width:20.237cqw!important;left:calc(50% + 1.098cqw);bottom:-.843cqw;}
 /* Both PNGs have a 398px height. Match the 780px body panel; the 92px agent extension goes left. */
-.research-vision .rv-bodies .rv-base-image {width:32.53cqw!important;}
-.research-vision .rv-bodies .rv-hover-image {width:36.37cqw!important;left:calc(50% - 1.92cqw);}
-.research-vision .rv-partner .rv-base-image {width:15.07cqw!important;left:calc(50% + 3.975cqw);}
-.research-vision .rv-partner .rv-hover-image {width:24.65cqw!important;left:calc(50% + 2.75cqw);bottom:-4.08cqw;clip-path:none;}
+.research-vision .rv-bodies .rv-base-image {width:34.2804cqw!important;}
+.research-vision .rv-bodies .rv-hover-image {width:38.324cqw!important;left:calc(50% - 2.022cqw);}
+.research-vision .rv-partner .rv-base-image {width:15.876cqw!important;left:calc(50% + 3.975cqw);}
+.research-vision .rv-partner .rv-hover-image {width:25.97cqw!important;left:calc(50% + 2.75cqw);bottom:-4.302cqw;clip-path:none;}
 
 /* Single-line labels remain below the artwork. */
 .research-vision .rv-label span {white-space:nowrap;}
@@ -422,9 +422,9 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-artwork {cursor:default;pointer-events:none;}
 
 /* Keep Interact visible on both faces, shortening it beside the wider transparent GIF. */
-.research-vision .rv-interact {left:65.65%;top:calc(60.6% + .7cqw);width:12.1%;opacity:1;visibility:visible;}
-.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.2%;top:calc(60.6% + .95cqw);width:10.8%;opacity:1;visibility:visible;}
-.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact svg text {font-size:23px;}
+.research-vision .rv-interact {left:65.65%;top:calc(100% - 16.5cqw);width:12.1%;opacity:1;visibility:visible;}
+.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.5%;top:calc(100% - 16.3cqw);width:9.6%;opacity:1;visibility:visible;}
+.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact svg text {font-size:25px;}
 /* Align the default Local Partner button with its original static image. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
 
@@ -456,10 +456,10 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-partner:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% + 2.75cqw - var(--rv-back-button-width) / 2);}
 
 /* In the agent face, Delegate ends at the agent icon rather than underneath it. */
-.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate {left:18.8%;top:calc(60.6% + .7cqw);width:7.8%;}
-.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg text {font-size:31px;transform:translateY(9px);}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate {left:19.05%;top:calc(100% - 16.05cqw);width:7%;}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg text {font-size:33px;transform:translateY(9px);}
 .research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg g {stroke-width:7;}
-.research-vision .rv-bodies:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - 1.92cqw - var(--rv-back-button-width) / 2);}
+.research-vision .rv-bodies:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - 2.022cqw - var(--rv-back-button-width) / 2);}
 
 /* Mobile research diagram touch targets: preserve the artwork and arrows,
    but reserve a larger, readable row of controls underneath. */
