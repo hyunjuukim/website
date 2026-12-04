@@ -398,20 +398,20 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision button.rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision button.rv-hotspot::before,.research-vision button.rv-hotspot::after {content:none!important;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
-.research-vision .rv-delegate {left:19.4%;top:calc(60.6% + 1.02cqw);width:8.8%;}
-.research-vision .rv-delegate svg text {font-size:25px;}
-.research-vision .rv-delegate svg g {stroke-width:6.2;}
+.research-vision .rv-delegate {left:18.8%;top:calc(60.6% + 1.1cqw);width:10.5%;}
+.research-vision .rv-delegate svg text {font-size:23px;transform:translateY(3px);}
+.research-vision .rv-delegate svg g {stroke-width:5.2;}
 .research-vision .rv-connector svg {display:block;width:100%;height:auto;overflow:visible;font-family:inherit;}
 @media (prefers-reduced-motion:reduce) {.research-vision .rv-artwork img,.research-vision .rv-label {transition:none!important;}}
 
 /* Match the shared circle and body-panel geometry, not the full image canvas. The extra VR view and AI Agent extend upward. */
-.research-vision .rv-user .rv-base-image {width:18.75cqw!important;}
-.research-vision .rv-user .rv-hover-image {width:20.65cqw!important;left:calc(50% + 1.12cqw);bottom:-.86cqw;}
+.research-vision .rv-user .rv-base-image {width:17.44cqw!important;}
+.research-vision .rv-user .rv-hover-image {width:19.20cqw!important;left:calc(50% + 1.04cqw);bottom:-.80cqw;}
 /* Both PNGs have a 398px height. Match the 780px body panel; the 92px agent extension goes left. */
-.research-vision .rv-bodies .rv-base-image {width:34.98cqw!important;}
-.research-vision .rv-bodies .rv-hover-image {width:39.106cqw!important;left:calc(50% - 2.063cqw);}
-.research-vision .rv-partner .rv-base-image {width:16.2cqw!important;left:calc(50% + 3.975cqw);}
-.research-vision .rv-partner .rv-hover-image {width:26.5cqw!important;left:calc(50% + 2.75cqw);bottom:-4.39cqw;clip-path:none;}
+.research-vision .rv-bodies .rv-base-image {width:32.53cqw!important;}
+.research-vision .rv-bodies .rv-hover-image {width:36.37cqw!important;left:calc(50% - 1.92cqw);}
+.research-vision .rv-partner .rv-base-image {width:15.07cqw!important;left:calc(50% + 3.975cqw);}
+.research-vision .rv-partner .rv-hover-image {width:24.65cqw!important;left:calc(50% + 2.75cqw);bottom:-4.08cqw;clip-path:none;}
 
 /* Single-line labels remain below the artwork. */
 .research-vision .rv-label span {white-space:nowrap;}
@@ -423,7 +423,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 
 /* Keep Interact visible on both faces, shortening it beside the wider transparent GIF. */
 .research-vision .rv-interact {left:65.65%;top:calc(60.6% + .7cqw);width:12.1%;opacity:1;visibility:visible;}
-.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.9%;top:calc(60.6% + .95cqw);width:9.4%;opacity:1;visibility:visible;}
+.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {left:63.2%;top:calc(60.6% + .95cqw);width:10.8%;opacity:1;visibility:visible;}
 .research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact svg text {font-size:23px;}
 /* Align the default Local Partner button with its original static image. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
@@ -456,10 +456,10 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-partner:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% + 2.75cqw - var(--rv-back-button-width) / 2);}
 
 /* In the agent face, Delegate ends at the agent icon rather than underneath it. */
-.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate {left:19.4%;top:calc(60.6% - .5cqw);width:6.05%;}
-.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg text {font-size:34px;}
-.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg g {stroke-width:8.9;}
-.research-vision .rv-bodies:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - 2.063cqw - var(--rv-back-button-width) / 2);}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate {left:18.8%;top:calc(60.6% + .7cqw);width:7.8%;}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg text {font-size:31px;transform:translateY(9px);}
+.research-vision .rv-stage:has(.rv-bodies:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-delegate svg g {stroke-width:7;}
+.research-vision .rv-bodies:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% - 1.92cqw - var(--rv-back-button-width) / 2);}
 
 /* Mobile research diagram touch targets: preserve the artwork and arrows,
    but reserve a larger, readable row of controls underneath. */
