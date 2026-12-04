@@ -370,31 +370,28 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 
 
 /* Interactive research vision: fixed composition matching the supplied 1055 x 303 reference. */
-.research-vision {position:relative;isolation:isolate;container-type:inline-size;width:100%;max-width:100%;aspect-ratio:1055 / 303;margin:20px 0 24px!important;color:#503426;}
-.research-vision .rv-title {position:absolute;z-index:4;top:4.5%;left:0;width:100%;font-size:2.65cqw;font-weight:700;line-height:1.2;text-align:center;margin:0!important;pointer-events:none;}
-.research-vision .rv-stage {position:absolute;inset:0;overflow:visible;}
+.research-vision {position:relative;isolation:isolate;container-type:inline-size;width:100%;max-width:100%;aspect-ratio:1055 / 435;margin:20px 0 24px!important;color:#503426;}
+.research-vision .rv-title {position:absolute;z-index:4;top:3%;left:0;width:100%;font-size:2.65cqw;font-weight:700;line-height:1.2;text-align:center;margin:0!important;pointer-events:none;}
+.research-vision .rv-stage {position:absolute;inset:30.345% 0 0;overflow:visible;}
 .research-vision .rv-node {position:absolute;min-width:0;z-index:2;}
 .research-vision .rv-user {left:2.37%;top:25.41%;width:17.91%;height:67%;}
 .research-vision .rv-bodies {left:32.04%;top:20.79%;width:34.98%;height:71.62%;}
 .research-vision .rv-partner {left:78.77%;top:26.07%;width:17.91%;height:66.34%;}
 .research-vision .rv-hotspot {position:absolute;inset:0;z-index:2;display:block;width:100%!important;height:100%!important;min-width:0;appearance:none;cursor:pointer;background:transparent!important;border:0!important;border-radius:10px;padding:0!important;margin:0!important;box-shadow:none!important;outline:none;transform:none!important;overflow:visible;}
 .research-vision .rv-node img {display:block;width:100%!important;max-width:100%!important;height:100%!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;object-fit:contain;object-position:center bottom;pointer-events:none;}
-.research-vision .rv-hover-image {position:absolute;inset:0;z-index:1;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .16s ease,visibility .16s ease;}
-.research-vision .rv-base-image {opacity:1;transition:opacity .16s ease;}
+.research-vision .rv-hover-image {position:absolute;inset:0;z-index:2;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .16s ease,visibility .16s ease;}
+.research-vision .rv-base-image {position:relative;z-index:1;opacity:1;transition:opacity .16s ease;}
 .research-vision .rv-hotspot:focus-visible {outline:2px solid #A67C52!important;outline-offset:3px;}
 .research-vision .rv-connector {position:absolute;z-index:1;min-width:0;color:#503426;line-height:0;pointer-events:none;}
 .research-vision .rv-delegate {left:18.96%;top:46.1%;width:12.56%;}
 .research-vision .rv-interact {left:67.4%;top:50.2%;width:12.0%;}
 .research-vision .rv-connector svg {display:block;width:100%;height:auto;overflow:visible;font-family:inherit;}
-@media (hover:hover) and (pointer:fine) {
-  .research-vision .rv-hotspot:hover {background:transparent!important;border:0!important;box-shadow:none!important;outline:none!important;}
-  .research-vision .rv-hotspot:hover .rv-base-image {opacity:0;}
-  .research-vision .rv-hotspot:hover + .rv-hover-image {visibility:visible;opacity:1;}
-}
+/* The AI preview grows upward, keeping its remote-body panel anchored at the original bottom edge. */
+.research-vision .rv-bodies .rv-hover-image {inset:auto 0 0;height:auto!important;max-height:none!important;object-fit:contain;}
+.research-vision .rv-node:not(.rv-preview-error) .rv-hotspot:hover .rv-base-image {opacity:0;}
+.research-vision .rv-node:not(.rv-preview-error) .rv-hotspot:hover .rv-hover-image {visibility:visible;opacity:1;}
 @media (prefers-reduced-motion:reduce) {
   .research-vision .rv-node img {transition:none!important;}
-  .research-vision .rv-partner .rv-hotspot:hover .rv-base-image {opacity:1;}
-  .research-vision .rv-partner .rv-hotspot:hover + .rv-hover-image {visibility:hidden;opacity:0;}
 }
 
 /* Image buttons never inherit the site's filled text-button hover treatment. */
