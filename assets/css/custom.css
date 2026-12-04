@@ -420,3 +420,18 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {opacity:0;visibility:hidden;}
 /* Keep the button fixed across both faces to avoid a pointer-leave loop when the image changes. */
 .research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
+
+/* Hover the title hint to draw attention to all three label buttons in a short wave.
+   Animate the labels only, keeping their hit areas and image states unchanged. */
+.research-vision .rv-title-hint {pointer-events:auto;cursor:default;}
+@keyframes rv-button-hop {
+  0%,100% {transform:translateY(0);}
+  38% {transform:translateY(-.85cqw);}
+  68% {transform:translateY(.12cqw);}
+  84% {transform:translateY(-.18cqw);}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .research-vision:has(.rv-title-hint:hover) .rv-label {animation:rv-button-hop .62s ease-in-out both;}
+  .research-vision:has(.rv-title-hint:hover) .rv-bodies .rv-label {animation-delay:.10s;}
+  .research-vision:has(.rv-title-hint:hover) .rv-partner .rv-label {animation-delay:.20s;}
+}
