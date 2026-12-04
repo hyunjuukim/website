@@ -404,7 +404,7 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 .research-vision .rv-user .rv-base-image {width:18.75cqw!important;}
 .research-vision .rv-user .rv-hover-image {width:20.65cqw!important;left:calc(50% + 1.12cqw);bottom:-.86cqw;}
 .research-vision .rv-bodies .rv-artwork img {width:34.98cqw!important;}
-.research-vision .rv-partner .rv-base-image {width:18.75cqw!important;}
+.research-vision .rv-partner .rv-base-image {width:16cqw!important;left:calc(50% + 3.975cqw);}
 .research-vision .rv-partner .rv-hover-image {width:29.5cqw!important;bottom:-.4cqw;clip-path:circle(48.1% at 50% 50%);}
 
 /* Single-line labels remain below the artwork. */
@@ -414,3 +414,9 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 
 /* Artwork is display-only. Only the visible label button receives pointer and keyboard interaction. */
 .research-vision .rv-artwork {cursor:default;pointer-events:none;}
+
+/* Only the GIF face replaces the Interact connector. Restore the original static partner's size and center. */
+.research-vision .rv-interact {left:67.4%;top:60.6%;width:12.1%;opacity:1;visibility:visible;}
+.research-vision .rv-stage:has(.rv-partner:not(.rv-preview-error) .rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"])) .rv-interact {opacity:0;visibility:hidden;}
+/* Keep the button fixed across both faces to avoid a pointer-leave loop when the image changes. */
+.research-vision .rv-partner button.rv-hotspot {left:calc(50% + 3.975cqw - var(--rv-button-width) / 2);}
