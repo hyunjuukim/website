@@ -452,3 +452,29 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 /* Match each button to the visible face, keeping the baseline fixed. */
 .research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {width:var(--rv-back-button-width)!important;left:calc(50% - var(--rv-back-button-width) / 2);}
 .research-vision .rv-partner:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {left:calc(50% + 2.75cqw - var(--rv-back-button-width) / 2);}
+
+/* Mobile research diagram touch targets: preserve the artwork and arrows,
+   but reserve a larger, readable row of controls underneath. */
+@media (max-width: 767px) {
+  .research-vision {margin-bottom:62px!important;}
+  .research-vision .rv-user {--rv-button-width:26cqw;--rv-back-button-width:22cqw;--rv-mobile-offset:1.675cqw;}
+  .research-vision .rv-bodies {--rv-button-width:32cqw;--rv-back-button-width:36cqw;--rv-mobile-offset:0cqw;}
+  .research-vision .rv-partner {--rv-button-width:29cqw;--rv-back-button-width:32cqw;--rv-mobile-offset:.75cqw;}
+  .research-vision .rv-node button.rv-hotspot {
+    left:calc(50% + var(--rv-mobile-offset) - var(--rv-button-width) / 2);
+    height:44px!important;min-height:44px!important;max-height:44px!important;
+    border-radius:8px;
+    touch-action:manipulation;
+  }
+  .research-vision .rv-node:not(.rv-preview-error) button.rv-hotspot:is([aria-pressed="true"]:not([data-preview="true"]),[aria-pressed="false"][data-preview="true"]) {
+    left:calc(50% + var(--rv-mobile-offset) - var(--rv-back-button-width) / 2);
+  }
+  .research-vision .rv-label {
+    font-size:clamp(11px,3.2cqw,14px);
+    line-height:1.15;
+    padding:4px;
+    border-radius:8px;
+    white-space:normal;
+  }
+  .research-vision .rv-label span {white-space:normal;overflow-wrap:normal;}
+}
