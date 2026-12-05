@@ -169,7 +169,8 @@ html:not(.dark) ::selection {background:#ead6c4;color:#39271b;}
 #work-in-progress .featured-research-image img {display:block;width:100%;height:auto;object-fit:contain;margin:0 !important;background:transparent;}
 #work-in-progress .featured-research-image img[src$="/walking-together-remote-co-navigation-with-embodied-telepresence/teaser_fixed.png"] {width:88%;margin-inline:auto !important;}
 #work-in-progress .walkbeside-progress { margin-top: 8px; }
-#work-in-progress .walkbeside-progress-toggle { cursor: pointer; padding: 6px 12px; border: 1px solid #d6b89f; border-radius: 5px; color: #805a40; background: white; font-size: 14px; font-weight: 600; line-height: 1.4; }
+#work-in-progress .walkbeside-progress-toggle { cursor: pointer; padding: 6px 12px; border: 1px solid #A67C52; border-radius: 5px; color: #fff; background: #A67C52; font-size: 14px; font-weight: 600; line-height: 1.4; }
+#work-in-progress .walkbeside-progress-toggle:is(:hover,:focus-visible) { background: #503426; border-color: #503426; }
 #work-in-progress .walkbeside-progress-toggle::before { content: '▸ '; }
 #work-in-progress .walkbeside-progress-toggle[aria-expanded="true"]::before { content: '▾ '; }
 #work-in-progress .walkbeside-progress-list { display: grid; gap: 12px; margin-top: 12px; }
