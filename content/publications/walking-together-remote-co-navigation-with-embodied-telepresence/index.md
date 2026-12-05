@@ -7,7 +7,7 @@ publishDate: 2026-04-21T00:00:00Z
 publication_types: []
 publication: Manuscript in preparation
 publication_short: ""
-abstract: "WalkBeside explores navigational delegation through a VR-mediated quadruped telepresence robot that follows a local collaborator. Remote users adjust their relative position through natural room-scale movement."
+abstract: "WalkBeside is a VR-mediated quadruped telepresence system for exploring unfamiliar spaces together. The local collaborator leads, and the robot follows by default, freeing the remote user to focus on the walkthrough and conversation. By moving naturally within their own room, the remote user can bring the robot closer, shift it to the side, or hang back."
 summary: 
 tags:
   - Work in Progress

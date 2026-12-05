@@ -167,6 +167,15 @@ html:not(.dark) ::selection {background:#ead6c4;color:#39271b;}
 #work-in-progress :is(.container,.max-w-prose,.max-w-screen-md,.max-w-screen-lg,.max-w-3xl,.max-w-4xl,.prose) {width:100% !important;max-width:76rem !important;margin-inline:auto;}
 #work-in-progress .featured-research-row {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start;padding:2rem 0;border-bottom:1px solid #b9a99b55;}
 #work-in-progress .featured-research-image img {display:block;width:100%;height:auto;object-fit:contain;margin:0 !important;background:transparent;}
+#work-in-progress .featured-research-image img[src$="/walking-together-remote-co-navigation-with-embodied-telepresence/teaser_fixed.png"] {width:88%;margin-inline:auto !important;}
+#work-in-progress .walkbeside-progress { margin-top: 8px; }
+#work-in-progress .walkbeside-progress-toggle { cursor: pointer; padding: 6px 12px; border: 1px solid #d6b89f; border-radius: 5px; color: #805a40; background: white; font-size: 14px; font-weight: 600; line-height: 1.4; }
+#work-in-progress .walkbeside-progress-toggle::before { content: '▸ '; }
+#work-in-progress .walkbeside-progress-toggle[aria-expanded="true"]::before { content: '▾ '; }
+#work-in-progress .walkbeside-progress-list { display: grid; gap: 12px; margin-top: 12px; }
+#work-in-progress .walkbeside-progress-card { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 14px; }
+#work-in-progress .walkbeside-progress-card img { width: min(160px, 100%); height: auto; border: 1px solid #e9ded5; border-radius: 4px; }
+#work-in-progress .walkbeside-progress-unavailable { font-size: 13px; color: #655b55; }
 #work-in-progress .featured-research-label {font-size:.8rem;font-weight:700;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;}
 #work-in-progress .featured-research-award {border:1px solid currentColor;border-radius:999px;padding:.2rem .65rem;font-size:.75rem;}
 #work-in-progress .featured-research-copy h3 {font-size:1.35rem;line-height:1.35;margin:.6rem 0 !important;}
