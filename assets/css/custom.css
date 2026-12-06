@@ -544,3 +544,10 @@ html body #work-in-progress .walkbeside-progress-card a.walkbeside-progress-vide
 
 /* Keep Previous Progress hover independent from the abstract control. */
 #work-in-progress .walkbeside-progress-toggle:is(:hover,:focus-visible) {background:var(--hk-hover)!important;color:var(--hk-hover-text)!important;border-color:var(--hk-hover)!important;}
+
+/* Previous Progress: image-only gallery with translucent ochre video hover. */
+#work-in-progress .walkbeside-progress-thumbnail {isolation:isolate;}
+#work-in-progress .walkbeside-progress-thumbnail::after {content:"";position:absolute;inset:0;background:rgba(201,166,119,.48);opacity:0;transition:opacity .18s ease;pointer-events:none;z-index:1;}
+#work-in-progress .walkbeside-progress-thumbnail .walkbeside-progress-overlay {z-index:2;background:#805a40;color:#fff!important;-webkit-text-fill-color:#fff!important;pointer-events:none;}
+#work-in-progress .walkbeside-progress-thumbnail:is(:hover,:focus-visible)::after {opacity:1;}
+@media (hover:none), (pointer:coarse) {#work-in-progress .walkbeside-progress-thumbnail::after {opacity:1;}}
