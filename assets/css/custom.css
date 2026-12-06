@@ -234,10 +234,10 @@ a[href]:not([href*="/authors/"]):not([href*="/author/"]):not(.bio-social-icon):n
 :is(button, [role="button"],input[type="button"],input[type="submit"]):not(:disabled):not([aria-disabled="true"]):not(.rv-hotspot):is(:hover,:focus-visible),
 :is(#papers,#work-in-progress) .featured-research-copy details > summary > a:is(:hover,:focus-visible),
 :is(#papers,#work-in-progress) .featured-research-copy details > summary > span:first-child:hover,
-:is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible > span:first-child,
+:is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible:not(:has(:focus-visible)) > span:first-child,
 :is(#papers,#work-in-progress) .featured-research-copy .featured-research-links a:is(:hover,:focus-visible),
 :is(#papers,#work-in-progress) .research-abstract summary:is(:hover,:focus-visible) {background:var(--hk-hover)!important;color:var(--hk-hover-text)!important;border-color:var(--hk-hover)!important;text-decoration:none!important;}
-:is(#papers,#work-in-progress) .featured-research-copy details > summary:has(a:hover) > span:first-child {background:transparent!important;color:inherit!important;border-color:#d6b89f!important;}
+
 :is(a[href],button,summary,[role="button"],[role="link"],input[type="button"],input[type="submit"]):focus-visible {outline:2px solid var(--hk-focus);outline-offset:3px;}
 a[href*="/authors/"],a[href*="/author/"] {cursor:default!important;}
 @media(prefers-reduced-motion:reduce){:is(a[href],button,summary,[role="button"],[role="link"],input[type="button"],input[type="submit"]){transition:none!important;}}
@@ -248,7 +248,7 @@ html:not(.dark) #section-resume-biography-3 :is(div,span).bg-primary-100 svg {co
 
 /* Filled brown resource controls distinguish actionable buttons from static badges. */
 html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details > summary > :is(span,a),html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy .featured-research-links a {background:#A67C52!important;color:#fff!important;border-color:#A67C52!important;text-decoration:none!important;}
-html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details > summary > :is(span,a):is(:hover,:focus-visible),html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy .featured-research-links a:is(:hover,:focus-visible),html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible > span:first-child {background:#503426!important;color:#fff!important;border-color:#503426!important;}
+html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details > summary > :is(span,a):is(:hover,:focus-visible),html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy .featured-research-links a:is(:hover,:focus-visible),html:not(.dark) :is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible:not(:has(:focus-visible)) > span:first-child {background:#503426!important;color:#fff!important;border-color:#503426!important;}
 
 #teaching a.teaching-course-button {display:inline-flex!important;background:#A67C52!important;color:#fff!important;text-decoration:none!important;align-items:center;white-space:nowrap;}
 #teaching a.teaching-course-button:is(:hover,:focus-visible) {background:#503426!important;color:#fff!important;text-decoration:none!important;}
