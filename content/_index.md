@@ -66,7 +66,7 @@ sections:
             <div class="walkbeside-progress-list">
               <div class="walkbeside-progress-card">
                 <img src="/website/media/walkbeside-progress-2025.png" alt="Go2 following a person and approaching an obstacle using LiDAR" loading="lazy" width="1672" height="941">
-                <div><strong>Dec 2025</strong><br>Robot Dog Follow &amp; LiDAR Obstacle Approach Demo<div style="margin-top:4px;"><a class="walkbeside-progress-video" href="https://youtu.be/hGDoYqXcbhI" target="_blank" rel="noopener noreferrer" aria-label="Watch Robot Dog Follow &amp; LiDAR Obstacle Approach Demo">Video</a></div></div>
+                <div><strong>Dec 2025</strong> <a class="walkbeside-progress-video" href="https://youtu.be/hGDoYqXcbhI" target="_blank" rel="noopener noreferrer" aria-label="Watch Robot Dog Follow &amp; LiDAR Obstacle Approach Demo">Video</a><br>Robot Dog Follow &amp; LiDAR Obstacle Approach Demo</div>
               </div>
               <div class="walkbeside-progress-card">
                 <img src="/website/media/walkbeside-progress-2024.png" alt="Remote VR user, a camera-equipped Go2, and a seated local user" loading="lazy" width="1672" height="941">
