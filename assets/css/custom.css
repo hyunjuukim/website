@@ -174,7 +174,7 @@ html:not(.dark) ::selection {background:#ead6c4;color:#39271b;}
 #work-in-progress .walkbeside-progress-toggle[aria-expanded="true"]::before { content: '▾ '; }
 #work-in-progress .walkbeside-progress-list { display: grid; gap: 12px; margin-top: 12px; }
 #work-in-progress .walkbeside-progress-card { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 14px; }
-#work-in-progress .walkbeside-progress-card img { width: min(160px, 100%); height: auto; border: 1px solid #e9ded5; border-radius: 4px; }
+#work-in-progress .walkbeside-progress-card img { width: min(320px, 100%); height: auto; border: 1px solid #e9ded5; border-radius: 4px; }
 #work-in-progress .walkbeside-progress-unavailable { font-size: 13px; color: #655b55; }
 #work-in-progress .featured-research-label {font-size:.8rem;font-weight:700;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;}
 #work-in-progress .featured-research-award {border:1px solid currentColor;border-radius:999px;padding:.2rem .65rem;font-size:.75rem;}
