@@ -557,3 +557,6 @@ html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail 
 html body :is(#papers,#work-in-progress) .featured-research-copy details > summary > :is(span:first-child,a) {background:#A67C52!important;background-color:#A67C52!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#A67C52!important;transition:none!important;opacity:1!important;}
 html body :is(#papers,#work-in-progress) .featured-research-copy details > summary > :is(span:first-child,a):is(:hover,:focus-visible) {background:#503426!important;background-color:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#503426!important;}
 html body :is(#papers,#work-in-progress) .featured-research-copy details > summary:focus-visible:not(:has(:focus-visible)) > span:first-child {outline:2px solid var(--hk-focus);outline-offset:3px;}
+
+/* Keep progress images within the visible title line width. */
+#work-in-progress #walkbeside-progress .walkbeside-progress-list {width:90%;max-width:100%;}
