@@ -363,13 +363,15 @@ html body header :is(a.nav-link,.navbar-nav a,nav ul a):is(:hover,:focus-visible
 @media(max-width:600px){.publication-image-dialog[open]{gap:24px;}}
 
 /* Compact inline publication link buttons, matching surrounding font size. */
-:is(.publication-compact-copy,.publication-dialog-copy) a[href] {
+:is(.publication-compact-copy,.publication-dialog-copy) a[href],
+#work-in-progress .walkbeside-progress-card a.walkbeside-progress-video {
  display:inline-block;vertical-align:baseline;font-size:inherit!important;line-height:1.2;font-weight:600;
  padding:2px 7px;border-radius:4px;background:#A67C52!important;color:#fff!important;
  -webkit-text-fill-color:#fff!important;text-decoration:none!important;white-space:nowrap;
  transition:background-color .15s ease;
 }
-html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:hover,:focus-visible) {
+html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:hover,:focus-visible),
+html body #work-in-progress .walkbeside-progress-card a.walkbeside-progress-video:is(:hover,:focus-visible) {
  background:#503426!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;
 }
 
@@ -528,3 +530,6 @@ html body :is(.publication-compact-copy,.publication-dialog-copy) a[href]:is(:ho
 }
 .bio-research-theme {background:#805a40;color:#fff!important;font-weight:700;}
 .bio-research-highlight {background:#f5e9dd;color:#503426!important;}
+
+/* Compact progress video links use the same visual treatment as publication links. */
+#work-in-progress .walkbeside-progress-card a.walkbeside-progress-video {font-size:12px!important;padding:2px 7px;line-height:1.2;}
