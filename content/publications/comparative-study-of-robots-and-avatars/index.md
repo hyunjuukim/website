@@ -25,6 +25,9 @@ links:
   - type: pdf
     url: "https://dl.acm.org/doi/10.1145/3816921"
   - type: video
+    url: "https://youtu.be/6osApRaqbI0"
+  - type: custom
+    name: Presentation
     url: "https://youtu.be/7JZ5uqtY8eA"
 image:
   filename: "Moneyshot.png"
