@@ -544,3 +544,11 @@ html body #work-in-progress .walkbeside-progress-card a.walkbeside-progress-vide
 #work-in-progress .walkbeside-progress-thumbnail {display:block;width:100%;max-width:none;}
 #work-in-progress .walkbeside-progress-card .walkbeside-progress-thumbnail img {display:block;width:100%;max-width:100%;height:auto;margin:0!important;box-sizing:border-box;}
 #work-in-progress .walkbeside-progress-caption {display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;}
+
+/* Progress images are static, including when global theme hover rules apply. */
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail,
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail img {animation:none!important;transition:none!important;transform:none!important;filter:none!important;opacity:1!important;box-shadow:none!important;cursor:default!important;background:transparent!important;}
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail::before,
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail::after,
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-overlay {display:none!important;content:none!important;}
+html body #work-in-progress #walkbeside-progress .walkbeside-progress-thumbnail img {pointer-events:none!important;}
