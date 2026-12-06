@@ -66,11 +66,9 @@ sections:
             <div class="walkbeside-progress-list">
               <div class="walkbeside-progress-card">
                 <a class="walkbeside-progress-thumbnail" href="https://youtu.be/hGDoYqXcbhI" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence with 360° View: Person Following and LiDAR-Guided Approach (2025)"><img src="/website/media/walkbeside-progress-2025.png" alt="Go2 following a person and approaching an obstacle using LiDAR" loading="lazy" width="1672" height="941"><span class="walkbeside-progress-overlay" aria-hidden="true">▶ Video</span></a>
-                <div><strong>Dec 2025</strong><br>Quadruped Telepresence with 360° View: Person Following and LiDAR-Guided Approach (2025)</div>
               </div>
               <div class="walkbeside-progress-card">
                 <a class="walkbeside-progress-thumbnail" href="https://youtu.be/vd2En0r5_rU" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence: Follow Demo (2024)"><img src="/website/media/walkbeside-progress-2024.png" alt="Remote VR user, a camera-equipped Go2, and a seated local user" loading="lazy" width="1672" height="941"><span class="walkbeside-progress-overlay" aria-hidden="true">▶ Video</span></a>
-                <div><strong>May 2024</strong><br>Quadruped Telepresence: Follow Demo (2024)</div>
               </div>
             </div>
           </div>
