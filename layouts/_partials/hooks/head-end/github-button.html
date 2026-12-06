@@ -10,7 +10,7 @@
     let url;
     try { url = new URL(href, document.baseURI); } catch (_) { return; }
     if (!['http:', 'https:'].includes(url.protocol)) return;
-    if (url.origin === location.origin && url.pathname.replace(/\\/$/, '') === location.pathname.replace(/\\/$/, '') && url.hash) return;
+    if (url.origin === location.origin && url.hash && (url.pathname === location.pathname || url.pathname + '/' === location.pathname || url.pathname === location.pathname + '/')) return;
     a.target = '_blank';
     a.relList.add('noopener', 'noreferrer');
   }
