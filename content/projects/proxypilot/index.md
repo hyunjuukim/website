@@ -1,5 +1,5 @@
 ---
-title: "ProxyPilot: Context-Adaptive Delegation of Robot Body Control for Agentic Telepresence Collaboration"
+title: "ProxyPilot: Delegating and Reclaiming Control in Telepresence"
 summary: "ProxyPilot investigates how remote collaborators can delegate and reclaim control of a telepresence robot while maintaining agency during interaction."
 date: 2026-11-25
 featured: false

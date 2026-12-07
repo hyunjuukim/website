@@ -1,5 +1,5 @@
 ---
-title: "WalkBeside: Designing Navigational Delegation for a Semi-Autonomous Robot in Embodied Telepresence"
+title: "WalkBeside: Navigational Delegation in Quadruped Telepresence"
 authors:
   - Hyunju Kim
 date: 2026-04-23
