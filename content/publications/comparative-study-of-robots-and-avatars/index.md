@@ -28,7 +28,7 @@ links:
     name: Presentation
     url: "https://youtu.be/7JZ5uqtY8eA"
   - type: custom
-    name: Demo Video
+    name: Demo
     url: "https://youtu.be/6osApRaqbI0"
 image:
   filename: "Moneyshot.png"
