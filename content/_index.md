@@ -70,7 +70,7 @@ sections:
               </div>
               <div class="walkbeside-progress-card">
                 <div class="walkbeside-progress-thumbnail"><img src="/website/media/walkbeside-progress-2024.png" alt="Remote VR user, a camera-equipped Go2, and a seated local user" loading="lazy" width="1672" height="941"></div>
-                <div class="walkbeside-progress-caption">Demo May 2024: <a class="walkbeside-progress-video" href="https://youtu.be/vd2En0r5_rU" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence: Follow Demo (2024)">Video</a></div>
+                <div class="walkbeside-progress-caption">Demo May 2024: <a class="walkbeside-progress-video" href="https://youtu.be/OGQ5SXCTMh8" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence: Follow Demo (2024)">Video</a></div>
               </div>
             </div>
           </div>
