@@ -67,10 +67,12 @@ sections:
               <div class="walkbeside-progress-card">
                 <div class="walkbeside-progress-thumbnail"><img src="/website/media/walkbeside-progress-2025.png" alt="Go2 following a person and approaching an obstacle using LiDAR" loading="lazy" width="1672" height="941"></div>
                 <div class="walkbeside-progress-caption">Demo Dec 2025: <a class="walkbeside-progress-video" href="https://youtu.be/hGDoYqXcbhI" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence with 360° View: Person Following and LiDAR-Guided Approach (2025)">Video</a></div>
+                <p class="walkbeside-progress-description">We mounted a 360° camera on a Unitree Go2 to give the remote user a panoramic view of the space. The demo shows two modes: (1) Follow mode, where the Go2 follows a person around the space, and (2) Obstacle Approach mode, where the Go2 detects an obstacle with its LiDAR and moves to a spot near it.</p>
               </div>
               <div class="walkbeside-progress-card">
                 <div class="walkbeside-progress-thumbnail"><img src="/website/media/walkbeside-progress-2024.png" alt="Remote VR user, a camera-equipped Go2, and a seated local user" loading="lazy" width="1672" height="941"></div>
                 <div class="walkbeside-progress-caption">Demo May 2024: <a class="walkbeside-progress-video" href="https://youtu.be/OGQ5SXCTMh8" target="_blank" rel="noopener noreferrer" aria-label="Watch Quadruped Telepresence: Follow Demo (2024)">Video</a></div>
+                <p class="walkbeside-progress-description">We built a VR telepresence prototype using a Unitree robot dog equipped with a gimbal-mounted RGB camera. A Unity app displayed the live camera feed in the VR headset and translated the user’s head rotation into gimbal movement. This let the user look around the robot’s surroundings simply by turning their head.</p>
               </div>
             </div>
           </div>
