@@ -108,7 +108,7 @@ sections:
           <div class="publication-compact-copy">
             <div><strong>Replicating the Design Space of Rendered Robot Faces</strong></div>
             <div><strong>Hyunju Kim</strong>, Douglas Dooley, Ross Mead, Saad Elbeleidy</div>
-            <div><em>HRI 2027 · Short Contributions · Accepted</em> · 37.8% acceptance rate</div>
+            <div><em>HRI 2027 · Short Contributions · Accepted</em> · 37.8% acceptance rate · <a href="https://youtu.be/AuK9cQnvAvM" target="_blank" rel="noopener noreferrer">Video</a></div>
           </div>
         </article>
 
