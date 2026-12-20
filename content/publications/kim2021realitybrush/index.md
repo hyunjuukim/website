@@ -41,8 +41,7 @@ tags:
 links:
   - type: source
     url: https://link.springer.com/article/10.1007/s11042-020-09332-4
-  - type: custom
-    name: Presentation
+  - type: video
     url: https://www.youtube.com/watch?v=y5rFqXztRdk
 featured: false
 image:
