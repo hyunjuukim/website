@@ -42,7 +42,7 @@ links:
   - type: source
     url: https://link.springer.com/article/10.1007/s11042-020-09332-4
   - type: video
-    url: https://youtu.be/y5rFqXztRdk
+    url: https://youtu.be/wPhL7aOiyeY
 featured: false
 image:
   filename: RealityBrush.png
